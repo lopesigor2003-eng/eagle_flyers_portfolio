@@ -12,7 +12,7 @@ export const DESIGNER_PROFILE: DesignerProfileData = {
   bio: 'I design clean, high-converting websites tailored for local businesses, clinics, restaurants, fitness studios, and professional firms. Every layout is built around visual clarity, smooth mobile scrolling, and strong calls to action—so your brand makes an unforgettable first impression from the very first second.',
   avatarUrl: '/assets/aistudio/Retrato_Neon_em_Est_dio_Criativo_8d8c9e58.png',
   email: 'photoshopeditores@gmail.com',
-  instagram: 'igor_thumbnail_maker',
+  instagram: 'eagle_flyers_designer',
 };
 
 export const HIGHLIGHT_COMMITMENTS: HighlightCommitment[] = [

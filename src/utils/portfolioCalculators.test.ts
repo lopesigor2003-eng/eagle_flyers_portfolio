@@ -7,7 +7,12 @@ import {
   buildEmailInquiry,
   selectActiveRowVideoIds,
 } from './portfolioCalculators';
-import { WEBSITE_PROJECTS } from '../data/portfolioData';
+import { DESIGNER_PROFILE, WEBSITE_PROJECTS } from '../data/portfolioData';
+
+test('DESIGNER_PROFILE uses updated email and Instagram contact handle', () => {
+  assert.equal(DESIGNER_PROFILE.email, 'photoshopeditores@gmail.com');
+  assert.equal(DESIGNER_PROFILE.instagram, 'eagle_flyers_designer');
+});
 
 test('WEBSITE_PROJECTS contains all 32 local MP4 videos and static JPEG posters', () => {
   assert.equal(WEBSITE_PROJECTS.length, 32);
